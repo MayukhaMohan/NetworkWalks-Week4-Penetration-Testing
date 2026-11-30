@@ -1,0 +1,92 @@
+NETWORKWALKS
+WEEK 4 - PENETRATION TESTING PROJECT
+MEDIROZA GENERAL HOSPITAL
+
+Batch: B083
+Target: https://medirozahospital.com
+Project Type: Black-Box Penetration Testing
+Duration: 5 Days
+
+1. EXECUTIVE SUMMARY
+
+This report documents the Week 4 penetration testing and vulnerability assessment project conducted as part of the NetworkWalks cybersecurity internship.
+
+The assessment covered initial access, data extraction, data exposure analysis and security recommendations.
+
+2. SCOPE AND METHODOLOGY
+
+Target: Mediroza General Hospital website.
+
+Scope: Black-box penetration testing limited to the target domain, as specified in the project instructions.
+
+Project Milestones:
+
+M1 – Initial Access
+M2 – Data Extraction
+M3 – Data Exposure
+M4 – Penetration Testing Report
+
+Tools Used:
+Kali Linux
+Web Browser
+NetworkWalks Hash Calculator
+NetworkWalks Password Cracker
+
+3. FINDINGS AND EVIDENCE
+
+M1 – INITIAL ACCESS
+
+The website homepage and patient portal interface were reviewed.
+
+Observations:
+The public hospital information was visible.
+A patient portal was present.
+The portal displayed three password-protected PDF report entries.
+The login interface was reviewed.
+
+Evidence is available in the M1-initial folder.
+
+M2 – DATA EXTRACTION
+
+The project included analysis of password-protected PDF files.
+
+The NetworkWalks Hash Calculator was used to examine a PDF file and display an extracted hash.
+
+Evidence is available in the M2-data extraction folder.
+
+M3 – DATA EXPOSURE
+
+The project required analysis of extracted material and investigation of potential data exposure.
+
+Only verified findings should be included. Unverified confidential information has not been claimed as recovered.
+
+Evidence is available in the M3-data exposure folder.
+
+4. RISK RATING
+
+Potential security concerns requiring further assessment include:
+
+Authentication mechanisms.
+Access controls for sensitive documents.
+Protection of confidential information.
+
+Risk ratings should be assigned according to verified evidence.
+
+5. RECOMMENDATIONS AND REMEDIATION
+
+Implement strong authentication mechanisms.
+Apply appropriate access controls to sensitive documents.
+Use strong encryption for confidential PDF files.
+Restrict access to authorised users.
+Monitor access to sensitive resources.
+Conduct regular vulnerability assessments.
+Protect confidential patient and employee information.
+
+6. CONCLUSION
+
+This project provided practical exposure to penetration testing and vulnerability assessment.
+
+It helped develop an understanding of reconnaissance, authentication, document security, data exposure analysis, risk assessment and professional security reporting.
+
+Submitted to: NetworkWalks
+Project: Week 4 - Mediroza General Hospital

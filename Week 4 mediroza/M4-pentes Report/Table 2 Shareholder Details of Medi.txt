@@ -1,0 +1,24 @@
+Table 2: Shareholder Details of Mediroza General Hospital
+
+| No. | Shareholder Name                | Shareholding (%) | Shares Held   | Share Class  |
+| --- | ------------------------------- | ---------------- | ------------- | ------------ |
+| 1   | Dr. Rajesh Naidoo               | 18%              | 180,000       | Ordinary     |
+| 2   | Cedar Health Holdings (Pty) Ltd | 15%              | 150,000       | Ordinary     |
+| 3   | Dr. Johan van der Merwe         | 12%              | 120,000       | Ordinary     |
+| 4   | Reddy Family Trust              | 11%              | 110,000       | Ordinary     |
+| 5   | Thabo Molefe                    | 10%              | 100,000       | Ordinary     |
+| 6   | Sarah Botha                     | 9%               | 90,000        | Ordinary     |
+| 7   | Dr. Ahmed Kara                  | 8%               | 80,000        | Preferential |
+| 8   | Naledi Zulu                     | 7%               | 70,000        | Ordinary     |
+| 9   | Michael Roberts                 | 6%               | 60,000        | Ordinary     |
+| 10  | Dr. Vikram Chetty               | 4%               | 40,000        | Preferential |
+|     |   Total                         |   100%           |   1,000,000   |              |
+
+Hospital: Mediroza General Hospital
+
+Total shareholders: 10
+
+Total issued shares:1,000,000
+
+Share classes:Ordinary and Preferential
+

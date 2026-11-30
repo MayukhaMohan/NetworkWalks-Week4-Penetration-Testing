@@ -1,0 +1,41 @@
+Table 1: Monthly Salaries of All Employees
+
+Mediroza General Hospital
+
+| No. | Employee Name           | Monthly Salary (ZAR) |
+| --- | ----------------------- | -------------------- |
+| 1   | Dr. Rajesh Naidoo       | R138,000             |
+| 2   | Sarah Botha             | R152,000             |
+| 3   | Dr. Johan van der Merwe | R160,000             |
+| 4   | Dr. Anita Naicker       | R132,000             |
+| 5   | Dr. Ahmed Kara          | R128,000             |
+| 6   | Dr. Yusuf Cassim        | R74,000              |
+| 7   | Michael Roberts         | R96,000              |
+| 8   | Susan Pretorius         | R32,000              |
+| 9   | Jameel Malik            | R58,000              |
+| 10  | Thabo Molefe            | R46,000              |
+| 11  | Nomvula Khumalo         | R34,000              |
+| 12  | Lerato Mokoena          | R33,000              |
+| 13  | Bongani Ndlovu          | R35,000              |
+| 14  | Zanele Mahlangu         | R42,000              |
+| 15  | Kagiso Sithole          | R61,000              |
+| 16  | Naledi Zulu             | R26,000              |
+| 17  | Themba Nkosi            | R44,000              |
+| 18  | Palesa Radebe           | R43,000              |
+| 19  | Deepak Pillay           | R41,000              |
+| 20  | Kavitha Govender        | R35,000              |
+| 21  | Dr. Suresh Moodley      | R130,000             |
+| 22  | Dr. Fatima Patel        | R118,000             |
+| 23  | Nisha Singh             | R48,000              |
+| 24  | Dr. Vikram Chetty       | R135,000             |
+| 25  | David Smith             | R52,000              |
+| 26  | Karen O'Connor          | R29,000              |
+| 27  | James Wilson            | R27,000              |
+| 28  | Linda Fourie            | R19,000              |
+| 29  | Peter van Wyk           | R38,000              |
+| 30  | Andile Mbeki            | R21,000              |
+
+Total employees: 30
+Currency: South African Rand (ZAR)
+
+Salary frequency:Monthly
